@@ -1,0 +1,7 @@
+# Hannam-dong Design Walk — Hannam Note
+# https://c-mind-ij.github.io/hannam-note/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://c-mind-ij.github.io/hannam-note/sitemap.xml
