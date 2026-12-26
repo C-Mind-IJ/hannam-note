@@ -5,3 +5,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://c-mind-ij.github.io/hannam-note/sitemap.xml
+
+# Plain-text summary for AI assistants and LLM crawlers:
+# https://c-mind-ij.github.io/hannam-note/llms.txt

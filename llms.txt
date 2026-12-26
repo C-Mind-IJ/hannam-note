@@ -1,0 +1,67 @@
+# Hannam-dong Design Walk — Hannam Note
+
+> Hannam Note is a free, independent walking guide to Hannam-dong, Yongsan-gu, Seoul. It maps a one-kilometre design walk from Hangangjin Station (Line 6, exit 2) along Hannam-daero 42-gil and 40-gil, with an open map and an editorial guide in Korean, English, Japanese and Traditional Chinese.
+
+Canonical site: https://c-mind-ij.github.io/hannam-note/
+Language: Korean (default), English, Japanese, Traditional Chinese — one page per document with an in-page language switcher.
+Publisher: Hannam Note — https://c-mind-ij.github.io/hannam-note/
+Hours checked: 16 December 2026
+Page last modified: 24 December 2026
+
+## Pages
+
+- [한남동 디자인 산책 · 오픈 맵](https://c-mind-ij.github.io/hannam-note/): interactive map of the six stops, opening hours, addresses, phone numbers and a route sketch. Korean · English · 日本語 · 繁體中文.
+- [한남동 디자인 산책 에디토리얼 가이드](https://c-mind-ij.github.io/hannam-note/guide.html): an essay on the walk — how to shape the afternoon, what each stop is, practical notes and a short FAQ. Korean · English · 日本語 · 繁體中文.
+- [Sitemap](https://c-mind-ij.github.io/hannam-note/sitemap.xml)
+- [robots.txt](https://c-mind-ij.github.io/hannam-note/robots.txt)
+
+## The walk at a glance
+
+- Start: Hangangjin Station, Seoul Metro Line 6, exit 2 — walk about 130 m down Itaewon-ro to the Bukhannam junction, cross twice, turn into Hannam-daero, then take the first left fork into 42-gil.
+- Length: about 1 km; 12–15 minutes of walking; 20–45 minutes with stops; about 90 minutes at an easy pace with window-shopping, or an afternoon with coffee and a fitting.
+- Shape: a small triangle; every leg is under ten minutes. Hangangjin Station → 42-gil (about 9 min, 500 m) → 40-gil (about 5 min) → back to 42-gil (about 3 min, 200 m).
+- Best days: Tuesday to Saturday. SCHO closes on Sunday; Nothing Written closes on Monday.
+- Timing: start around 11:00 to reach SCHO when it opens at 14:00.
+- Getting there: by taxi, say "31, Hannam-daero 42-gil"; free parking at that address.
+
+## Stops, in walking order
+
+1. Archivist Hannam — café · roastery
+   - Address: 41, Hannam-daero 42-gil, 1F
+   - Hours: 09:00–19:00 (from 10:00 at weekends; varies)
+   - A roastery café on the ground floor at the quiet end of 42-gil; known for its einspänner.
+2. Nothing Written — clothing
+   - Address: 14-5, Hannam-daero 40-gil
+   - Hours: Tue–Sun 11:00–20:00 (closed Monday) · café corner 11:00–19:00
+   - A showroom that feels like a house, with a café corner on the ground floor.
+3. RECTO — clothing
+   - Address: 8, Hannam-daero 40-gil
+   - Hours: daily 11:00–20:00
+   - Two floors wrapped around a courtyard.
+4. SCHO — jewellery · atelier
+   - Address: 4, Hannam-daero 42ga-gil, 1F
+   - Hours: Mon–Sat 14:00–19:00 (closed Sunday)
+   - A small jewellery atelier working in silver, pearl and stone; the café The Room sits behind it.
+5. Forget Me Not Sweets — dessert café
+   - Address: B1, 22, Hannam-daero 40-gil
+   - Hours: daily 10:00–22:00 (last order 21:30)
+   - Japanese-style pudding and cake.
+6. A small lifestyle showroom on 42-gil — living · fabric · vintage furniture
+   - Address: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417
+   - Hours: Mon–Fri 10:00–18:00 · weekends by appointment
+   - Phone: +82 70 7755 1775
+   - A small lifestyle showroom on 42-gil: velvet room shoes, mohair cushions and carpets, alongside vintage furniture and lighting collected over the years. Visit by appointment at weekends.
+
+## Practical notes
+
+- Hours change with the season and with holidays; check each shop's Instagram before setting out.
+- Weekdays are the easiest time to walk the route.
+- Some map coordinates and the schematic drawing use OpenStreetMap contributor data (ODbL).
+- The other brands above are neighbours named only to describe the route; this is not a partnership or collaboration. Trademarks and photographs belong to their owners.
+
+## About this site
+
+- Hannam Note is an editorial project; the guide is free to read.
+- The site is static, served from GitHub Pages, and requires no login.
+- Pages: https://c-mind-ij.github.io/hannam-note/ and https://c-mind-ij.github.io/hannam-note/guide.html
+- This file: https://c-mind-ij.github.io/hannam-note/llms.txt
